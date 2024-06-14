@@ -1,4 +1,4 @@
-#Server Overview
+# Server Overview
 
 The following is an overview of the features of our server.
 
@@ -12,10 +12,6 @@ View the BlueMap in your browser by adding `:8080` to the server address.
 ### [Cycle Paintings](https://modrinth.com/mod/cycle-paintings)
 
 Easily cycle through placed paintings by right-clicking them with another painting in hand.
-
-### [Set Home](https://modrinth.com/mod/cyansethome)
-
-Use `/set-home <home_name>` and `/remove-home <home_name>` to manage homes.
 
 ### [Silence Mobs](https://modrinth.com/mod/silence-mobs)
 
