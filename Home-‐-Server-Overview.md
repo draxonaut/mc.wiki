@@ -7,7 +7,7 @@ Several performance and quality-of-life mods are included.
 
 ### [BlueMap](https://bluemap.bluecolored.de/)
 
-View the BlueMap in your browser by adding `:8080` to the server address.
+View the BlueMap in your browser by adding `:8880` to the server address.
 
 ### [Cycle Paintings](https://modrinth.com/mod/cycle-paintings)
 
