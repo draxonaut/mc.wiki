@@ -13,6 +13,10 @@ View the BlueMap in your browser by adding `:8880` to the server address.
 
 Easily cycle through placed paintings by right-clicking them with another painting in hand.
 
+### [Set Home](https://modrinth.com/mod/cyansethome)
+
+Set a home with `/sethome <name>`, and teleport to your home with `/home <name>` (you need to type the name in order for it to work). The maximum number of homes per player is 1.
+
 ### [Silence Mobs](https://modrinth.com/mod/silence-mobs)
 
 With a stick in your hand, use the `/silencestick` command to create the Silence Stick, and **LEFT**-click on mobs to silence them.
