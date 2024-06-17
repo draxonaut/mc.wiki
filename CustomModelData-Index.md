@@ -13,6 +13,7 @@ The current models on the server are the following:
 | Base Item | Custom Item | Number |
 | --- | --- | --- |
 | carved_pumpkin | test_hat | 1 |
+| carved_pumpkin | explorerhat | 2 |
 | ... | ... | ... |
 
 To request a model, please send them your `model.json` and `model.png` files to me directly and I will add them to the server.
