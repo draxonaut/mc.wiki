@@ -21,15 +21,27 @@ Set a home with `/sethome <name>`, and teleport to your home with `/home <name>`
 
 With a stick in your hand, use the `/silencestick` command to create the Silence Stick, and **LEFT**-click on mobs to silence them.
 
+### [Toggle Item Frames](https://modrinth.com/mod/toggle-item-frames/)
+
+**Sneak + Right Click** with an _empty hand_ to toggle the visibility of an item frame.
+
 ### [Tree Harvester](https://modrinth.com/mod/tree-harvester/version/1.21.0-8.9-fabric+forge+neo)
 
 Shift + mine to harvest the entire tree.
 
 ### Server Performance Mods and Features
 * [Chunky](https://modrinth.com/plugin/chunky)
+* [Discord Integration](https://modrinth.com/plugin/dcintegration)
+* [Ferrite Core](https://modrinth.com/mod/ferrite-core)
 * [Head Name Fix](https://modrinth.com/mod/headfix)
+* [Lithium](https://modrinth.com/mod/lithium)
 * [Mob Heads](https://modrinth.com/mod/just-mob-heads)
 
+### Libraries/API
+* [Cloth Config](https://modrinth.com/mod/cloth-config)
+* [Collective](https://modrinth.com/mod/collective)
+* [CyanLib](https://modrinth.com/mod/cyanlib)
+* [Fabric API](https://modrinth.com/mod/fabric-api)
 
 # Custom Features
 There are some additions, outside of mods, included to enhance the Vanilla experience.
