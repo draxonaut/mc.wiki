@@ -15,6 +15,7 @@ The current models on the server are the following:
 | carved_pumpkin | test_hat | 1 |
 | carved_pumpkin | explorerhat | 2 |
 | carved_pumpkin | bicorn | 3 |
+| crossbow | musket | 1 |
 | ... | ... | ... |
 
 To request a model, please send them your `model.json` and `model.png` files to me directly and I will add them to the server.
